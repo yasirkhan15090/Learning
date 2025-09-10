@@ -36,6 +36,7 @@ while True:
                     print(f"'{key}' = '{meaning}'")
                     found = True
             if not found:
+                
                 print("No word with that meaning found.")
 
         else:
