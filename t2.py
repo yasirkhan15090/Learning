@@ -1,13 +1,13 @@
 dictionary = {}
 
+print("***Dictionary Menu***")
+print("1.ADD word with meaning")
+print("2.Search a word")
+print("3.Change the meaning of a word")
+print("4.Delete a word")
+print("5.exit")
 while True:
-    print("***Dictionary Menu***")
-    print("1.ADD word with meaning")
-    print("2.Search a word")
-    print("3.Change the meaning of a word")
-    print("4.Delete a word")
-    print("5.exit")
-    
+
     choice = input("Enter a number for a function 1 to 5: ")
     
     if choice == '1':
